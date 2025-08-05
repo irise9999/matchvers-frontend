@@ -1,0 +1,1 @@
+console.log('Matchvers frontend loaded');
